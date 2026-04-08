@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Loja Tech</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>TechStore</h1>
+        <div class="cart-icon" onclick="toggleCart()">🛒 <span id="cart-count">0</span></div>
+    </header>
+
+    <main id="product-grid">
+        <!-- Produtos serão inseridos aqui pelo JavaScript -->
+    </main>
+
+    <aside id="cart" class="cart-hidden">
+        <h2>Seu Carrinho</h2>
+        <div id="cart-items"></div>
+        <p>Total: R$ <span id="cart-total">0.00</span></p>
+        <button onclick="checkout()">Finalizar Compra</button>
+        <button onclick="toggleCart()">Fechar</button>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>
